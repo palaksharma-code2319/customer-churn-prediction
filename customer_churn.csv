@@ -1,0 +1,304 @@
+age,tenure_months,contract,internet_type,monthly_charges,support_calls,churn
+53,43.0,Two year,DSL,1370,2,No
+67,62.0,Month-to-month,DSL,1070,2,Yes
+38,12.0,One year,Cable,720,3,Yes
+24,53.0,month-to-month,Cable,810,0,No
+26,32.0,One year,DSL,980,0,No
+34,44.0,One year,Cable,1460,5,Yes
+28,42.0,One year,DSL,₹1430,5,Yes
+58,26.0,One year,DSL,450,6,Yes
+63,2.0,Month-to-month,DSL,870,1,Yes
+45,27.0,One year,fiber,880,1,No
+31,12.0,One year,Fiber,480,2,Yes
+39,68.0,Month-to-month,DSL,1100,7,Yes
+20,20.0,One year,DSL,920,5,No
+38,48.0,One year,DSL,1060,5,Yes
+23,41.0,Month-to-month,DSL,1050,0,No
+48,,One year,Fiber,1450,1,No
+51,70.0,Month-to-month,Fiber,350,2,No
+61,35.0,One year,Fiber,490,1,No
+50,13.0,Two year,DSL,880,1,No
+39,53.0,Month-to-month,DSL,1140,0,No
+30,25.0,Month-to-month,Cable,390,1,No
+32,71.0,Two year,DSL,460,1,yes
+64,9.0,One year,Fiber,860,0,Yes
+44,13.0,Month-to-month,Fiber,590,7,Yes
+24,38.0,One year,Cable,1410,6,Yes
+65,38.0,Month-to-month,Cable,1340,2,Yes
+37,52.0,Month-to-month,DSL,470,1,No
+53,48.0,Two year,DSL,570,5,No
+34,69.0,Month-to-month,Fiber,1390,3,Yes
+64,17.0,Month-to-month,DSL,490,0,No
+70,29.0,Two year,DSL,940,2,No
+39,26.0,One year,DSL,300,5,No
+21,38.0,Two year,DSL,1470,0,No
+61,13.0,One year,DSL,890,0,No
+61,16.0,Two year,DSL,320,5,No
+40,9.0,Month-to-month,Fiber,1280,1,Yes
+27,50.0,One year,Cable,660,2,No
+25,38.0,Month-to-month,DSL,550,5,Yes
+62,41.0,Two year,Fiber,1420,1,No
+60,29.0,One year,Fiber,320,7,No
+62,22.0,Month-to-month,Fiber,1250,3,Yes
+69,57.0,Month-to-month,DSL,650,1,No
+45,15.0,Month-to-month,DSL,790,2,Yes
+51,49.0,Two year,Fiber,530,0,No
+40,39.0,One year,DSL,₹860,0,No
+52,58.0,Month-to-month,DSL,340,7,Yes
+29,52.0,One year,Fiber,900,0,No
+59,29.0,One year,Fiber,330,0,No
+26,29.0,One year,Cable,550,4,No
+66,72.0,Two year,DSL,870,0,No
+37,16.0,Two year,DSL,1410,6,Yes
+61,46.0,Month-to-month,Cable,770,1,No
+66,59.0,Month-to-month,Fiber,310,4,Yes
+23,24.0,Month-to-month,DSL,540,4,Yes
+43,24.0,Month-to-month,Cable,1390,4,Yes
+54,64.0,One year,DSL,1140,2,No
+35,49.0,One year,DSL,1230,3,No
+26,50.0,Month-to-month,Fiber,1300,6,Yes
+59,8.0,Month to month,DSL,910,6,No
+52,68.0,Month-to-month,DSL,1000,5,No
+35,70.0,Month-to-month,Fiber,720,7,Yes
+29,22.0,One year,Cable,390,3,No
+68,28.0,Two year,Fiber,1440,0,No
+48,67.0,Two year,Fiber,1380,1,No
+52,18.0,Month-to-month,DSL,560,2,Yes
+65,29.0,Two year,DSL,1200,4,No
+34,32.0,Month-to-month,Fibre,1350,0,Yes
+67,7.0,Two year,DSL,740,6,No
+49,23.0,One year,DSL,650,1,No
+51,2.0,Month-to-month,Fiber,1150,2,Yes
+27,1.0,Month-to-month,DSL,610,7,Yes
+43,34.0,Two year,DSL,600,6,No
+28,39.0,Month-to-month,Fiber,1280,3,Yes
+27,44.0,Month-to-month,DSL,490,5,Yes
+38,71.0,Two year,Cable,360,6,No
+53,19.0,One year,DSL,1390,6,No
+32,39.0,One year,Fiber,1020,0,No
+250,10.0,Month-to-month,DSL,1350,1,Yes
+51,50.0,One year,Fiber,1240,6,Yes
+56,14.0,Month-to-month,Fiber,690,2,Yes
+60,17.0,Month-to-month,Fiber,1270,2,Yes
+26,14.0,Month-to-month,Fiber,1210,2,Yes
+24,48.0,Month-to-month,Cable,960,2,Yes
+20,4.0,Month-to-month,DSL,400,1,Yes
+65,21.0,Month-to-month,Fiber,1020,2,NO 
+52,11.0,One year,DSL,690,6,Yes
+66,59.0,Two year,Cable,310,6,No
+45,10.0,One year,Cable,1210,4,Yes
+22,66.0,Month-to-month,DSL,1100,1,No
+40,30.0,Month-to-month,Fiber,550,5,Yes
+68,40.0,Month-to-month,DSL,360,0,No
+64,42.0,Month-to-month,Fiber,₹340,2,Yes
+63,23.0,One year,Fiber,810,2,Yes
+29,45.0,Month-to-month,DSL,1070,4,Yes
+32,34.0,Month-to-month,Fiber,1080,1,Yes
+62,26.0,Month-to-month,DSL,1350,2,Yes
+20,46.0,One year,DSL,1380,1,Yes
+64,25.0,One year,Fiber,1090,7,Yes
+42,5.0,Month-to-month,Cable,550,6,Yes
+70,19.0,Month-to-month,DSL,1500,4,Yes
+63,42.0,Month-to-month,DSL,1340,0,No
+64,61.0,ONE YEAR,Fiber,480,2,Yes
+28,15.0,Month-to-month,DSL,1370,0,No
+46,60.0,Month-to-month,DSL,640,5,Yes
+21,51.0,Two year,Cable,510,2,No
+44,33.0,One year,DSL,1120,5,Yes
+20,46.0,Month-to-month,DSL,1360,0,Yes
+57,42.0,One year,Fiber,720,6,Yes
+44,67.0,Month-to-month,Fiber,1180,5,Yes
+31,22.0,Month-to-month,Cable,1260,4,Yes
+28,27.0,Month-to-month,Fiber,600,7,Yes
+19,44.0,One year,Fiber,640,4,Yes
+39,55.0,Month-to-month,Fiber,580,2,Yes
+66,65.0,Two year,Fiber,1330,6,No
+26,68.0,Month-to-month,DSL,1120,2,No
+44,67.0,Month-to-month,Fiber,610,6,Yes
+62,58.0,One year,DSL,490,1,No
+65,44.0,Two year,Cable,880,1,No
+48,15.0,Month-to-month,Fiber,640,3,Yes
+32,22.0,One year,DSL,820,6,Yes
+39,,Two year,DSL,1420,3,No
+23,57.0,Month-to-month,Fiber,1320,6,Yes
+27,8.0,Month-to-month,Fiber,680,2,Yes
+25,17.0,One year,DSL,1120,6,Yes
+33,47.0,Month-to-month,Fiber,880,2,Yes
+34,18.0,Month-to-month,DSL,710,7,Yes
+65,17.0,One year,Cable,1250,6,Yes
+67,27.0,Month-to-month,Cable,1160,2,Yes
+65,63.0,Month-to-month,DSL,900,2,No
+27,40.0,Two year,DSL,350,4,No
+58,35.0,Month-to-month,Fiber,1230,1,No
+19,38.0,Month-to-month,Cable,1100,1,No
+35,35.0,Month-to-month,DSL,1240,2,Yes
+48,38.0,One year,DSL,1390,3,Yes
+20,25.0,Month-to-month,Fiber,1000,2,Yes
+52,41.0,One year,DSL,1190,0,No
+57,5.0,Two year,DSL,900,0,No
+26,2.0,Month-to-month,Fiber,₹1170,1,Yes
+37,38.0,One year,DSL,460,0,No
+56,64.0,One year,Fiber,430,0,No
+41,72.0,One year,Fiber,870,5,Yes
+27,70.0,Month-to-month,Fiber,620,1,No
+27,29.0,Month-to-month,Fiber,1170,2,Yes
+35,1.0,Month-to-month,Cable,1460,6,Yes
+53,25.0,Month-to-month,Fiber,1120,2,Yes
+64,16.0,Month-to-month,Cable,430,2,Yes
+36,50.0,Month-to-month,DSL,1470,2,Yes
+65,34.0,Two year,DSL,610,6,No
+19,1.0,One year,Fiber,480,0,No
+37,60.0,Month-to-month,Fiber,1170,2,Yes
+24,10.0,One year,dsl,1090,1,Yes
+42,11.0,Two year,DSL,810,0,No
+65,10.0,Month-to-month,Fiber,620,3,Yes
+19,39.0,Month-to-month,DSL,1450,6,Yes
+51,57.0,Month-to-month,Cable,360,5,Yes
+62,35.0,One year,Fiber,1190,3,Yes
+56,9.0,Month-to-month,Fiber,690,6,Yes
+34,55.0,Month-to-month,DSL,1260,1,No
+33,28.0,Two year,Fiber,760,0,No
+39,37.0,Two year,Fiber,760,1,No
+19,42.0,Two Year ,DSL,340,2,No
+43,26.0,Month-to-month,Fiber,1420,4,Yes
+53,42.0,Two year,DSL,450,0,No
+27,28.0,Two year,Fiber,1300,5,No
+55,9.0,Month-to-month,Fiber,1300,1,Yes
+32,54.0,One year,DSL,1250,2,Yes
+69,28.0,One year,DSL,390,2,No
+21,30.0,Month-to-month,Fiber,1450,2,Yes
+55,37.0,Month-to-month,Fiber,450,0,No
+38,66.0,One year,Fiber,1360,7,Yes
+65,1.0,One year,DSL,470,5,Yes
+20,46.0,One year,DSL,760,7,Yes
+32,60.0,One year,Fiber,1360,1,No
+45,23.0,Two year,DSL,1310,4,Yes 
+35,3.0,Month-to-month,Fiber,1360,0,Yes
+22,36.0,Month-to-month,DSL,970,0,No
+32,67.0,One year,Fiber,1000,4,No
+49,6.0,Month-to-month,Fiber,380,5,Yes
+61,46.0,Two year,DSL,860,0,No
+23,60.0,One year,Fiber,510,3,No
+54,23.0,Month-to-month,Fiber,₹940,0,No
+36,60.0,One year,Fiber,1220,0,No
+20,65.0,Two year,DSL,880,5,No
+52,24.0,One year,DSL,1100,4,Yes
+39,37.0,Month-to-month,Fiber,450,4,Yes
+30,23.0,Month-to-month,Fiber,300,6,Yes
+35,56.0,Month-to-month,Fiber,790,4,Yes
+48,26.0,One year,DSL,770,6,Yes
+32,5.0,Month-to-month,Fiber,940,1,Yes
+27,31.0,Month-to-month,DSL,1380,2,Yes
+48,47.0,Month-to-month,Cable,370,0,No
+58,55.0,Month-to-month,DSL,1170,7,Yes
+50,25.0,Two year,Fiber,1240,0,No
+59,45.0,Month-to-month,Fiber,730,6,Yes
+59,40.0,Month-to-month,Fiber,1010,1,Yes
+50,63.0,Month-to-month,Fiber,1390,2,Yes
+38,56.0,Two year,Fiber,1100,0,No
+18,39.0,Month-to-month,DSL,900,2,No
+24,40.0,Two year,Fiber,790,7,Yes
+46,56.0,One year,cable,1400,2,No
+47,45.0,Month-to-month,DSL,1370,7,Yes
+54,55.0,One year,Cable,920,7,Yes
+41,22.0,One year,Fiber,1080,6,Yes
+36,15.0,One year,Fiber,370,5,Yes
+59,59.0,Month-to-month,DSL,1300,2,Yes
+27,10.0,one year,Cable,740,7,No
+26,39.0,One year,Fiber,1370,0,No
+51,18.0,Month-to-month,DSL,1190,2,Yes
+67,4.0,Month-to-month,Fiber,1410,3,Yes
+34,32.0,One year,Fiber,750,6,No
+49,48.0,Two year,Fiber,750,2,No
+68,2.0,One year,Fiber,1190,1,No
+29,64.0,Two year,Fiber,1430,7,No
+54,11.0,Month-to-month,DSL,560,5,Yes
+38,3.0,Two year,DSL,720,7,Yes
+56,46.0,Month-to-month,DSL,1360,5,Yes
+54,69.0,Month-to-month,Fiber,1410,2,No
+20,29.0,One year,Cable,990,1,No
+57,7.0,One year,DSL,510,0,No
+46,37.0,Month-to-month,Fiber,640,0,No
+34,24.0,Month-to-month,DSL,540,4,Yes
+54,40.0,Two year,Fiber,1110,6,Yes
+23,34.0,One year,DSL,₹850,5,No
+54,35.0,Month-to-month,Cable,1490,2,Yes
+39,28.0,One year,Fiber,670,3,No
+45,10.0,One year,DSL,1030,0,No
+69,61.0,Month-to-month,DSL,1150,0,No
+22,68.0,One year,DSL,350,2,No
+62,53.0,Month-to-month,DSL,1440,2,No
+39,67.0,Two year,Fiber,330,0,No
+64,4.0,Month-to-month,Fiber,1160,1,Yes
+21,17.0,Month-to-month,Fiber,800,0,Yes
+53,33.0,Month-to-month,DSL,1440,1,Yes
+64,32.0,Two year,Cable,310,4,No
+70,69.0,One year,DSL,680,2,No
+37,41.0,One year,Fiber,1460,6,Yes
+22,47.0,Month-to-month,Fiber,1110,1,Yes
+20,52.0,One year,DSL,660,5,No
+21,41.0,Two year,DSL,950,5,No
+50,42.0,Month-to-month,DSL,1190,1,No
+52,,Month-to-month,DSL,1330,4,Yes
+21,57.0,One year,DSL,510,6,Yes
+68,43.0,One year,Fiber,330,1,No
+61,51.0,One year,DSL,880,4,No
+34,12.0,Month-to-month,Fiber,1250,2,Yes
+44,14.0,Two year,Fiber,1000,1,No
+19,11.0,Month-to-month,DSL,1480,1,Yes
+32,21.0,One year,DSL,1430,0,No
+44,45.0,Month-to-month,Fiber,1190,4,Yes
+18,36.0,Month-to-month,Fiber,1130,6,Yes
+37,72.0,Month-to-month,Fiber,810,2,No
+22,24.0,Month-to-month,DSL,820,6,no
+58,50.0,Two year,Fiber,650,2,No
+63,29.0,One year,Cable,300,1,No
+23,54.0,One year,DSL,990,2,No
+39,24.0,One year,Fiber,410,1,No
+60,30.0,One year,Fiber,1180,5,Yes
+34,68.0,Month-to-month,Fiber,670,6,Yes
+33,46.0,Month-to-month,Fiber,1490,7,Yes
+27,20.0,One year,Fiber,430,0,Yes
+28,9.0,Month-to-month,DSL,420,1,No
+44,42.0,Month-to-month,Fiber,1440,4,Yes
+18,71.0,Two year,DSL,520,1,No
+19,29.0,One year,DSL,950,4,No
+62,59.0,One year,DSL,670,3,No
+64,14.0,One year,Cable,₹510,2,Yes
+23,3.0,Month-to-month,DSL,390,6,Yes
+59,45.0,Month-to-month,DSL,1420,4,Yes
+62,16.0,Month-to-month,Fiber,780,0,Yes
+29,6.0,One year,Fiber,1140,2,Yes
+21,36.0,One year,FIBER ,580,2,No
+54,55.0,Month-to-month,DSL,930,6,Yes
+53,64.0,Month-to-month,DSL,400,0,No
+42,25.0,One year,DSL,1290,0,No
+61,47.0,One year,Fiber,400,1,No
+61,50.0,Month-to-month,DSL,1230,7,Yes
+18,50.0,Two year,Fiber,910,5,No
+67,7.0,One year,Fiber,770,4,Yes
+28,57.0,Month-to-month,DSL,800,2,No
+63,23.0,Two year,Fiber,990,1,No
+24,30.0,One year,Cable,500,1,No
+60,61.0,Month-to-month,Fiber,540,0,No
+34,49.0,Month-to-month,Cable,1120,7,Yes
+69,13.0,Two year,Cable,970,1,No
+36,45.0,Two year,DSL,360,4,No
+30,54.0,Month-to-month,DSL,680,7,Yes
+55,25.0,Month-to-month,Fiber,1360,5,Yes
+52,31.0,Two year,DSL,1430,0,No
+18,46.0,Month-To-Month,DSL,580,6,Yes
+31,54.0,One year,Fiber,830,2,No
+59,4.0,Month-to-month,Fiber,1210,5,Yes
+59,14.0,One year,Fiber,530,2,Yes
+21,67.0,One year,Fiber,1100,0,No
+29,65.0,One year,Fiber,1140,6,No
+30,48.0,One year,DSL,1370,0,No
+70,28.0,One year,DSL,1340,6,Yes
+62,16.0,One year,Cable,1070,1,No
+27,12.0,Two year,Cable,600,5,No
+20,47.0,One year,Fiber,1050,7,Yes
+31,65.0,Month-to-month,Cable,330,1,No
+20,20.0,One year,DSL,920,5,No
+41,72.0,One year,Fiber,870,5,Yes
+64,32.0,Two year,Cable,310,4,No
